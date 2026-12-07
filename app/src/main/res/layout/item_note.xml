@@ -1,0 +1,20 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="17dp" android:layout_marginBottom="10dp" android:background="@drawable/bg_card"
+    android:clickable="true" android:focusable="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <TextView android:id="@+id/tvTitle" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+            android:ellipsize="end" android:maxLines="1" android:textSize="18sp" android:textStyle="bold" android:textColor="@color/ink"/>
+        <TextView android:id="@+id/btnPin" android:layout_width="43dp" android:layout_height="43dp" android:gravity="center" android:background="@drawable/bg_soft"
+            android:text="☆" android:textColor="@color/primary" android:textSize="24sp" android:contentDescription="Закрепить заметку"/>
+    </LinearLayout>
+    <TextView android:id="@+id/tvContent" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp"
+        android:textSize="14sp" android:textColor="@color/muted" android:ellipsize="end" android:maxLines="2"/>
+    <TextView android:id="@+id/tvTags" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp"
+        android:textSize="13sp" android:textColor="@color/primary" android:ellipsize="end" android:maxLines="1"/>
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="13dp" android:background="@color/border"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:gravity="center_vertical">
+        <TextView android:id="@+id/tvDate" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:textSize="11sp" android:textColor="@color/muted"/>
+        <TextView android:id="@+id/tvComments" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="11sp" android:textColor="@color/muted"/>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,11 @@
+<resources>
+    <color name="primary">#5065C9</color>
+    <color name="primary_dark">#26396F</color>
+    <color name="primary_soft">#E9EDFF</color>
+    <color name="canvas">#F5F7FB</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="ink">#172237</color>
+    <color name="muted">#66748A</color>
+    <color name="border">#E0E7F0</color>
+    <color name="danger">#B4233B</color>
+    </resources>

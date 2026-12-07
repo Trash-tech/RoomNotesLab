@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:padding="18dp" android:orientation="vertical">
+    <EditText android:id="@+id/etTitle" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:hint="@string/note_title_hint"
+        android:inputType="textCapSentences" android:maxLines="2" />
+    <EditText android:id="@+id/etBody" android:layout_width="match_parent"
+        android:layout_height="130dp" android:layout_marginTop="8dp"
+        android:hint="@string/note_body_hint" android:gravity="top|start"
+        android:inputType="textMultiLine|textCapSentences" />
+</LinearLayout>
